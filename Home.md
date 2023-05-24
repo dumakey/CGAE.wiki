@@ -42,6 +42,13 @@ Due to the lack of a huge dataset with which to comprehensively train the networ
 
 ## Results
 <img src="https://github.com/dumakey/CGAE/assets/29286764/4010c383-9a70-41c3-995a-4462ff3fd770"  width="1200" height="800">
+Predicted contours over a set of test samples (unseen contours for the model).
+
+<img src="https://github.com/dumakey/CGAE/assets/29286764/a49f7fe3-17ce-4914-9c58-d9cc38d353f0"  width="1200" height="800">
+Generated contours.
+
+
+
 
 
 
