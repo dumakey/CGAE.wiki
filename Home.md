@@ -37,13 +37,16 @@ Due to the lack of a huge dataset with which to comprehensively train the networ
 * Image resizing
 
 # Example over a representative dataset
-* Training dataset:
-* Augmented dataset:
+An original dataset made of 900 samples has been used to train the model. In order to cross-validate while training, the dataset was split in three subsets:
+* Training dataset, used entirely to train the model. Size: 75% of the original's dataset size.
+* Cross-validation dataset, to assess the performance (overfitting/underfitting) of the model while training. Size: 12.5% of the original's dataset size.
+* Test dataset, to make predictions once the model is trained. Size: 12.5% of the original's dataset size.
 
 ## Results
+Down below there are some predicted contours over the set of test samples (unseen contours for the model).
 <img src="https://github.com/dumakey/CGAE/assets/29286764/4010c383-9a70-41c3-995a-4462ff3fd770"  width="1200" height="900">
-Predicted contours over a set of test samples (unseen contours for the model).
 
+As for the capability of the model to generate new samples (sample from the latent space), some generated contours are shown hereafter. Even though the images exhibit quite a lot of noise in some cases, the mean contour can be easily identified. Furthermore, there is a good variety of shapes that demonstrate the ability of the encoder to sample in a well structured latent space.
 <img src="https://github.com/dumakey/CGAE/assets/29286764/a49f7fe3-17ce-4914-9c58-d9cc38d353f0"  width="1200" height="900">
 Generated contours.
 
