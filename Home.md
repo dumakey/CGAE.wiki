@@ -46,7 +46,7 @@ An original dataset made of 900 samples has been used to train the model. In ord
 Down below there are some predicted contours over the set of test samples (unseen contours for the model).
 <img src="https://github.com/dumakey/CGAE/assets/29286764/4010c383-9a70-41c3-995a-4462ff3fd770"  width="1200" height="900">
 
-As for the capability of the model to generate new samples (sample from the latent space), some generated contours are shown hereafter. Even though the images exhibit quite a lot of noise in some cases, the mean contour can be easily identified. Furthermore, there is a good variety of shapes that demonstrate the ability of the encoder to sample in a well structured latent space.
+As for the capability of the model to generate new samples (to sample from the latent space), some generated contours are shown hereafter. Even though the images exhibit quite a lot of noise in some cases, the mean contour can be easily identified. Furthermore, there is a good variety of shapes that demonstrate the ability of the encoder to sample in a well structured latent space.
 <img src="https://github.com/dumakey/CGAE/assets/29286764/a49f7fe3-17ce-4914-9c58-d9cc38d353f0"  width="1200" height="900">
 Generated contours.
 
