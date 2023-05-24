@@ -39,3 +39,9 @@ Due to the lack of a huge dataset with which to comprehensively train the networ
 # Example over a representative dataset
 * Training dataset:
 * Augmented dataset:
+
+## Results
+<img src="https://github.com/dumakey/CGAE/assets/29286764/4010c383-9a70-41c3-995a-4462ff3fd770"  width="200" height="150">
+
+
+
