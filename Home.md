@@ -41,7 +41,7 @@ Due to the lack of a huge dataset with which to comprehensively train the networ
 * Augmented dataset:
 
 ## Results
-<img src="https://github.com/dumakey/CGAE/assets/29286764/4010c383-9a70-41c3-995a-4462ff3fd770"  width="200" height="150">
+<img src="https://github.com/dumakey/CGAE/assets/29286764/4010c383-9a70-41c3-995a-4462ff3fd770"  width="800" height="600">
 
 
 
